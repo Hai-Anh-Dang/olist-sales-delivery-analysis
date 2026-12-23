@@ -1,7 +1,5 @@
 # Power BI dashboard
 
-**[Open the live interactive Power BI dashboard](https://app.powerbi.com/view?r=eyJrIjoiMzE1OWZlYzctMzA5NC00YTljLWExYTItNWIzNjJlZWJjM2M4IiwidCI6Ijc1ZGIzZDY4LTExMGYtNDI1NS05MTE5LWFhNjMxOGMyMDY2YyJ9)**
-
 The published report turns the SQL analysis into three business-facing views:
 
 | Dashboard view | Business purpose |
