@@ -34,8 +34,6 @@ The published Power BI report provides three recruiter-friendly views:
 | Categories and Sellers | Compare commercial contribution with seller-associated delivery outcomes. |
 | Delivery and Cancellations | Identify delivery exceptions and material cancellation cohorts. |
 
-**[Open the live Power BI dashboard](https://app.powerbi.com/view?r=eyJrIjoiMzE1OWZlYzctMzA5NC00YTljLWExYTItNWIzNjJlZWJjM2M4IiwidCI6Ijc1ZGIzZDY4LTExMGYtNDI1NS05MTE5LWFhNjMxOGMyMDY2YyJ9)**
-
 For metric logic and report review guidance, see [powerbi/README.md](powerbi/README.md).
 
 ## Data and methods
@@ -52,7 +50,7 @@ See the [SQL analysis](sql/README.md), [metric definitions](powerbi/metric_defin
 | --- | --- |
 | [data/](data/) | Source notes and data dictionary; no raw transaction extract. |
 | [sql/](sql/) | Reproducible analytical SQL queries. |
-| [powerbi/](powerbi/) | Live dashboard link, report structure, and metric definitions. |
+| [powerbi/](powerbi/) |  report structure, and metric definitions. |
 | [report/](report/) | Detailed written case study. |
 
 ## Limitations
