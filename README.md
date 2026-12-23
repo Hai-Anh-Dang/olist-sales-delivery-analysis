@@ -46,12 +46,6 @@ Orders, items, and payments remain at their correct grains. Delivered merchandis
 
 See the [SQL analysis](sql/README.md), [metric definitions](powerbi/metric_definitions.md), and [written case study](report/case_study.md).
 
-## Recruiter review path
-
-1. Open the [Power BI dashboard](https://app.powerbi.com/view?r=eyJrIjoiMzE1OWZlYzctMzA5NC00YTljLWExYTItNWIzNjJlZWJjM2M4IiwidCI6Ijc1ZGIzZDY4LTExMGYtNDI1NS05MTE5LWFhNjMxOGMyMDY2YyJ9) and scan the overview KPIs and trends.
-2. Review category, seller, delivery, and cancellation views for the exception patterns above.
-3. Check the [SQL queries](sql/README.md) for reproducible logic and the [case study](report/case_study.md) for interpretation and caveats.
-
 ## Project files
 
 | Folder | Contents |
