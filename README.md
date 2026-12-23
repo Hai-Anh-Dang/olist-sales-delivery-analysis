@@ -3,7 +3,6 @@
 Historical e-commerce analysis using **SQL Server and Power BI** to understand marketplace activity, delivery performance, seller/category contribution, and cancellation patterns.
 
 **Purchase period:** 4 September 2016 to 17 October 2018  
-**Live dashboard:** [Open the interactive Power BI report](https://app.powerbi.com/view?r=eyJrIjoiMzE1OWZlYzctMzA5NC00YTljLWExYTItNWIzNjJlZWJjM2M4IiwidCI6Ijc1ZGIzZDY4LTExMGYtNDI1NS05MTE5LWFhNjMxOGMyMDY2YyJ9)
 
 ## Business question
 
